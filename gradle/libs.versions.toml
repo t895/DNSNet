@@ -45,7 +45,7 @@ aboutLibraries = "15.3.0"
 graphicsShapes = "1.1.0"
 material3 = "1.5.0"
 runtimeAndroid = "1.13.0"
-ktor = "3.6.1"
+ktor = "3.6.2"
 kotlinxIo = "0.9.3"
 
 [libraries]
