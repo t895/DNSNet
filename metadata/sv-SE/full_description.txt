@@ -1,0 +1,3 @@
+DNSNet låter dig få större kontroll över vilken internettrafik som går till och från enheten. Du kan hämta värdfiler för att blockera kända annons- eller skadliga värdnamn och sedan skapa undantag efter behov.
+
+Det fungerar genom att skapa en lättviktig VPN-tjänst som filtrerar internettrafiken när du använder enheten. Om du får problem med att ansluta till en webbplats eller använda en app kan du alltid undanta en app från filtreringen eller skapa ett undantag för ett visst värdnamn.
