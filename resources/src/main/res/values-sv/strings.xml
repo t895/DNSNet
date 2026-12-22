@@ -188,4 +188,5 @@
     <string name="oisd_big_description">Hela listan som kräver en betydande mängd systemminne. Om du inte vet vad det innebär väljer du den lilla listan i stället.</string>
     <string name="oisd_small">oisd – small</string>
     <string name="oisd_small_description">En mindre version av den stora listan som kräver mindre systemminne.</string>
+    <string name="translator_credits">Swedish: Daniel Nylander</string>
 </resources>
